@@ -15,7 +15,7 @@ import ru.kata.spring.boot_security.demo.service.UserService;
 import javax.validation.Valid;
 import java.security.Principal;
 import java.util.Set;
-
+///
 @Controller
 @RequestMapping("/admin")
 public class AdminController {
